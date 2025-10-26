@@ -1,0 +1,12 @@
+# Interface graphique
+PySide6>=6.5.0
+
+# Base de données - Compatible Python 3.13
+SQLAlchemy>=2.0.35
+psycopg2-binary>=2.9.11
+
+# Gestion des variables d'environnement
+python-dotenv>=1.0.0
+
+# Utilitaires
+python-dateutil>=2.8.0
